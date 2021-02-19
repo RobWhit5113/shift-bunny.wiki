@@ -42,3 +42,4 @@
 * Users will be able to view a calendar of their upcoming shifts
 * A Logged in user will be able to create a profile to become a shifter
 * Billing and Payments will occur through the application
+* Shifters can review owners of the shifts that they have worked for
