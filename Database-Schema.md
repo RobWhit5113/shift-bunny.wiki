@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/RobWhit5113/shift-bunny/blob/main/frontend/images/database-schema.png)
+![Database Schema](https://github.com/RobWhit5113/shift-bunny/blob/main/frontend/public/images/database-schema.png)
